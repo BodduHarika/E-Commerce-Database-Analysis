@@ -1,0 +1,4 @@
+-- Name your imported table records. Create each measure separately.
+Visits = COUNTROWS(records)
+Purchases = SUM(records[purchased])
+Conversion = DIVIDE([Purchases],[Visits])

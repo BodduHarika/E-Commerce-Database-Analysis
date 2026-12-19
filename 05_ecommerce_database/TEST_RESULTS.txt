@@ -1,0 +1,25 @@
+Core smoke test (synthetic data)
+Exit status: 0
+E-Commerce Database Analysis 1200 rows {'Visits': 1200, 'Conversion': '15.3%', 'B minus A': '+3.4 pp', 'A/B p-value': '0.104'}
+
+
+Output validation tests
+test_csv_and_sqlite_match (__main__.DemoTest.test_csv_and_sqlite_match) ... ok
+test_metrics_and_dashboard (__main__.DemoTest.test_metrics_and_dashboard) ... ok
+test_queries (__main__.DemoTest.test_queries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
+
+
+Output validation tests
+test_csv_and_sqlite_match (__main__.DemoTest.test_csv_and_sqlite_match) ... ok
+test_metrics_and_dashboard (__main__.DemoTest.test_metrics_and_dashboard) ... ok
+test_queries (__main__.DemoTest.test_queries) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK
